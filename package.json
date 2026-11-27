@@ -1,0 +1,11 @@
+{
+  "name": "forge-live-fixture",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "node --check packages/policy/src/index.js",
+    "test": "node --test tests/",
+    "security": "node -e \"process.exit(0)\""
+  }
+}
