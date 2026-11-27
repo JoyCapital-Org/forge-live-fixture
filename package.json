@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "typecheck": "node --check packages/policy/src/index.js",
-    "test": "node --test tests/",
+    "test": "node --test tests/*.test.js",
     "security": "node -e \"process.exit(0)\""
   }
 }
